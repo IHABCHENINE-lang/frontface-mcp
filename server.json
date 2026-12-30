@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getvoiceavatar/getvoiceavatar",
+  "title": "FrontFace by getvoiceavatar",
+  "description": "Read-only facts on FrontFace, an AI character receptionist for HighLevel and calendar stacks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getvoiceavatar.com/developers#ai-agents",
+  "icons": [
+    {
+      "src": "https://getvoiceavatar.com/logo-pip-180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getvoiceavatar.com/mcp"
+    }
+  ]
+}
